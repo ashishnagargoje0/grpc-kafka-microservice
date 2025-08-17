@@ -1,0 +1,11 @@
+server:
+  host: "localhost"
+  port: "50051"
+
+kafka:
+  brokers:
+    - "localhost:9092"
+  topics:
+    user_events: "user-events"
+  consumer:
+    group_id: "user-service-group"
